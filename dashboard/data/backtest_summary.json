@@ -1,0 +1,12 @@
+{
+  "id": 5,
+  "total_signals": 129,
+  "correct_signals": 60,
+  "hit_rate": 0.4651,
+  "total_pnl": -2293.4,
+  "roi_pct": -22.93,
+  "sharpe_ratio": -0.9674,
+  "max_drawdown": 27.87,
+  "avg_edge": 0.0894,
+  "run_at": "2026-03-23 13:22:48"
+}

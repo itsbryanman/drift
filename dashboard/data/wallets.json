@@ -1,0 +1,502 @@
+[
+  {
+    "address": "0xdb27bf2ac5d428a9c63dbc914611036855a6c56e",
+    "pseudonym": "DrPufferfish",
+    "total_profit": 270770.39434861887,
+    "total_volume": 631028.165063,
+    "markets_traded": 100,
+    "win_rate": 0.0,
+    "leaderboard_rank": 1,
+    "last_updated": "2026-03-23 12:29:26"
+  },
+  {
+    "address": "0x8e433d051bfb5cc6a1f7e5a0452029b7ffb4a3cd",
+    "pseudonym": "hotdogcat",
+    "total_profit": 258786.2251770338,
+    "total_volume": 128205.0,
+    "markets_traded": 0,
+    "win_rate": 0.5,
+    "leaderboard_rank": 2,
+    "last_updated": "2026-03-23 12:29:26"
+  },
+  {
+    "address": "0xee613b3fc183ee44f9da9c05f53e2da107e3debf",
+    "pseudonym": "sovereign2013",
+    "total_profit": 227196.32708192477,
+    "total_volume": 128011.83138700001,
+    "markets_traded": 17,
+    "win_rate": 0.5,
+    "leaderboard_rank": 3,
+    "last_updated": "2026-03-23 12:29:27"
+  },
+  {
+    "address": "0xf195721ad850377c96cd634457c70cd9e8308057",
+    "pseudonym": "nz8",
+    "total_profit": 211444.01625535032,
+    "total_volume": 5052.11,
+    "markets_traded": 7,
+    "win_rate": 0.25,
+    "leaderboard_rank": 4,
+    "last_updated": "2026-03-23 12:29:27"
+  },
+  {
+    "address": "0x93abbc022ce98d6f45d4444b594791cc4b7a9723",
+    "pseudonym": "gatorr",
+    "total_profit": 188877.50103494164,
+    "total_volume": 256186.862179,
+    "markets_traded": 28,
+    "win_rate": 0.6667,
+    "leaderboard_rank": 5,
+    "last_updated": "2026-03-23 12:29:28"
+  },
+  {
+    "address": "0xc8075693f48668a264b9fa313b47f52712fcc12b",
+    "pseudonym": "texaskid",
+    "total_profit": 175587.79736082995,
+    "total_volume": 0.0,
+    "markets_traded": 3,
+    "win_rate": 0.3333,
+    "leaderboard_rank": 6,
+    "last_updated": "2026-03-23 12:29:28"
+  },
+  {
+    "address": "0x8f037a2e4fd49d11267f4ab874ab7ba745ac64d6",
+    "pseudonym": "Anointed-Connect",
+    "total_profit": 171432.76028090986,
+    "total_volume": 157923.83232299998,
+    "markets_traded": 100,
+    "win_rate": 0.0,
+    "leaderboard_rank": 7,
+    "last_updated": "2026-03-23 12:29:29"
+  },
+  {
+    "address": "0x9976874011b081e1e408444c579f48aa5b5967da",
+    "pseudonym": "BWArmageddon",
+    "total_profit": 165460.92380661084,
+    "total_volume": 0.0,
+    "markets_traded": 8,
+    "win_rate": 0.125,
+    "leaderboard_rank": 8,
+    "last_updated": "2026-03-23 12:29:30"
+  },
+  {
+    "address": "0x6211f97a76ed5c4b1d658f637041ac5f293db89e",
+    "pseudonym": "Tiger200",
+    "total_profit": 138312.83997846348,
+    "total_volume": 288464.89582000003,
+    "markets_traded": 21,
+    "win_rate": 0.0,
+    "leaderboard_rank": 9,
+    "last_updated": "2026-03-23 12:29:30"
+  },
+  {
+    "address": "0x03e8a544e97eeff5753bc1e90d46e5ef22af1697",
+    "pseudonym": "weflyhigh",
+    "total_profit": 137774.40964044468,
+    "total_volume": 0.0,
+    "markets_traded": 100,
+    "win_rate": 0.02,
+    "leaderboard_rank": 10,
+    "last_updated": "2026-03-23 12:29:31"
+  },
+  {
+    "address": "0x204f72f35326db932158cba6adff0b9a1da95e14",
+    "pseudonym": "swisstony",
+    "total_profit": 124874.63555007521,
+    "total_volume": 679702.9328120004,
+    "markets_traded": 100,
+    "win_rate": 0.85,
+    "leaderboard_rank": 11,
+    "last_updated": "2026-03-23 12:29:31"
+  },
+  {
+    "address": "0xa5ea13a81d2b7e8e424b182bdc1db08e756bd96a",
+    "pseudonym": "bossoskil1",
+    "total_profit": 107279.3114873413,
+    "total_volume": 149999.53892800002,
+    "markets_traded": 100,
+    "win_rate": 0.0,
+    "leaderboard_rank": 12,
+    "last_updated": "2026-03-23 12:29:32"
+  },
+  {
+    "address": "0xcd6482d6b4fd8f314384ad19f9e85ea0ce187445",
+    "pseudonym": "beoakdd",
+    "total_profit": 101304.47709999997,
+    "total_volume": 405974.99,
+    "markets_traded": 19,
+    "win_rate": 0.0,
+    "leaderboard_rank": 13,
+    "last_updated": "2026-03-23 12:29:32"
+  },
+  {
+    "address": "0x1bc0d88ca86b9049cf05d642e634836d5ddf4429",
+    "pseudonym": "212121212121212121212",
+    "total_profit": 101108.51638907939,
+    "total_volume": 43806.810892,
+    "markets_traded": 100,
+    "win_rate": 0.0102,
+    "leaderboard_rank": 14,
+    "last_updated": "2026-03-23 12:29:33"
+  },
+  {
+    "address": "0xaa59eaf5191632f4ffac0a05b5566375bde575ec",
+    "pseudonym": "0xaa59EAF5191632f4fFac0a05b5566375bDE575eC-1772661595670",
+    "total_profit": 83697.94835907505,
+    "total_volume": 1895.33,
+    "markets_traded": 0,
+    "win_rate": 0.5,
+    "leaderboard_rank": 15,
+    "last_updated": "2026-03-23 12:29:33"
+  },
+  {
+    "address": "0x07921379f7b31ef93da634b688b2fe36897db778",
+    "pseudonym": "ewelmealt",
+    "total_profit": 81703.09401438839,
+    "total_volume": 15246.766348000001,
+    "markets_traded": 31,
+    "win_rate": 0.0,
+    "leaderboard_rank": 16,
+    "last_updated": "2026-03-23 12:29:34"
+  },
+  {
+    "address": "0xa4f5650a655502b2e2bc66636d347a2fd8281079",
+    "pseudonym": "0xa4f5650a655502b2e2bc66636d347a2fd8281079",
+    "total_profit": 76000.74489906397,
+    "total_volume": 704557.1998649999,
+    "markets_traded": 5,
+    "win_rate": 0.6,
+    "leaderboard_rank": 17,
+    "last_updated": "2026-03-23 12:29:34"
+  },
+  {
+    "address": "0xb45a797faa52b0fd8adc56d30382022b7b12192c",
+    "pseudonym": "bcda",
+    "total_profit": 74073.59488619352,
+    "total_volume": 154417.566812,
+    "markets_traded": 14,
+    "win_rate": 0.2857,
+    "leaderboard_rank": 18,
+    "last_updated": "2026-03-23 12:29:35"
+  },
+  {
+    "address": "0xc65ca4755436f82d8eb461e65781584b8cadea39",
+    "pseudonym": "yesmamaok",
+    "total_profit": 70445.4961814282,
+    "total_volume": 0.0,
+    "markets_traded": 8,
+    "win_rate": 0.2857,
+    "leaderboard_rank": 19,
+    "last_updated": "2026-03-23 12:29:36"
+  },
+  {
+    "address": "0x59a0744db1f39ff3afccd175f80e6e8dfc239a09",
+    "pseudonym": "Blessed-Sunshine",
+    "total_profit": 69495.78850751417,
+    "total_volume": 252292.48581399999,
+    "markets_traded": 11,
+    "win_rate": 0.0909,
+    "leaderboard_rank": 20,
+    "last_updated": "2026-03-23 12:29:36"
+  },
+  {
+    "address": "0x0ddfd4f85fe7a11d67b9d692e719d2891270ab10",
+    "pseudonym": "misterluna",
+    "total_profit": 66841.51152063275,
+    "total_volume": 336726.36487600004,
+    "markets_traded": 17,
+    "win_rate": 0.25,
+    "leaderboard_rank": 21,
+    "last_updated": "2026-03-23 12:29:37"
+  },
+  {
+    "address": "0x37e4728b3c4607fb2b3b205386bb1d1fb1a8c991",
+    "pseudonym": "SemyonMarmeladov",
+    "total_profit": 62721.31099576609,
+    "total_volume": 55989.98,
+    "markets_traded": 100,
+    "win_rate": 0.0,
+    "leaderboard_rank": 22,
+    "last_updated": "2026-03-23 12:29:37"
+  },
+  {
+    "address": "0xa2cced8bfae7d645f7f437fb76becf2fcbb70cbc",
+    "pseudonym": "justwins",
+    "total_profit": 60862.101864110184,
+    "total_volume": 0.0,
+    "markets_traded": 9,
+    "win_rate": 0.7143,
+    "leaderboard_rank": 23,
+    "last_updated": "2026-03-23 12:29:38"
+  },
+  {
+    "address": "0x9d94f602535e518ee1cb6aade0ca9569f1b1017d",
+    "pseudonym": "eanvanezygv",
+    "total_profit": 60827.080657745886,
+    "total_volume": 315391.853494,
+    "markets_traded": 100,
+    "win_rate": 0.3261,
+    "leaderboard_rank": 24,
+    "last_updated": "2026-03-23 12:29:38"
+  },
+  {
+    "address": "0x507e52ef684ca2dd91f90a9d26d149dd3288beae",
+    "pseudonym": "GamblingIsAllYouNeed",
+    "total_profit": 49606.478961068395,
+    "total_volume": 793633.527376,
+    "markets_traded": 100,
+    "win_rate": 0.4947,
+    "leaderboard_rank": 25,
+    "last_updated": "2026-03-23 12:29:39"
+  },
+  {
+    "address": "0xaa075924e1dc7cff3b9fab67401126338c4d2125",
+    "pseudonym": "rustin",
+    "total_profit": 48493.075876184506,
+    "total_volume": 66432.58757799999,
+    "markets_traded": 100,
+    "win_rate": 0.0,
+    "leaderboard_rank": 26,
+    "last_updated": "2026-03-23 12:29:39"
+  },
+  {
+    "address": "0x7e3a1f95c558f39a51ff334d789e3e039b553246",
+    "pseudonym": "KaneAnalytics",
+    "total_profit": 43808.965216715005,
+    "total_volume": 118347.383635,
+    "markets_traded": 100,
+    "win_rate": 0.02,
+    "leaderboard_rank": 27,
+    "last_updated": "2026-03-23 12:29:40"
+  },
+  {
+    "address": "0xa3d48312c4c35c66752b19670fefbd2f18419969",
+    "pseudonym": "Maratk87",
+    "total_profit": 43267.816196131374,
+    "total_volume": 30043.356480000002,
+    "markets_traded": 9,
+    "win_rate": 0.0,
+    "leaderboard_rank": 28,
+    "last_updated": "2026-03-23 12:29:41"
+  },
+  {
+    "address": "0xc8ab97a9089a9ff7e6ef0688e6e591a066946418",
+    "pseudonym": "ArmageddonRewardsBilly",
+    "total_profit": 39312.800009356884,
+    "total_volume": 1398429.5043979997,
+    "markets_traded": 100,
+    "win_rate": 0.6062,
+    "leaderboard_rank": 29,
+    "last_updated": "2026-03-23 12:29:41"
+  },
+  {
+    "address": "0xde7be6d489bce070a959e0cb813128ae659b5f4b",
+    "pseudonym": "wan123",
+    "total_profit": 39021.81281591515,
+    "total_volume": 0.0,
+    "markets_traded": 100,
+    "win_rate": 0.0612,
+    "leaderboard_rank": 30,
+    "last_updated": "2026-03-23 12:29:42"
+  },
+  {
+    "address": "0x1cc16713196d456f86fa9c7387dd326a7f73b8df",
+    "pseudonym": "Wickier",
+    "total_profit": 38982.749247932516,
+    "total_volume": 0.0,
+    "markets_traded": 20,
+    "win_rate": 0.0,
+    "leaderboard_rank": 31,
+    "last_updated": "2026-03-23 12:29:42"
+  },
+  {
+    "address": "0xb6aee7f281e13b23bd959127f6e2b3dccb4e4df8",
+    "pseudonym": "hugesportswhale",
+    "total_profit": 38883.78363926214,
+    "total_volume": 340851.31652900006,
+    "markets_traded": 100,
+    "win_rate": 0.0,
+    "leaderboard_rank": 32,
+    "last_updated": "2026-03-23 12:29:43"
+  },
+  {
+    "address": "0x2005d16a84ceefa912d4e380cd32e7ff827875ea",
+    "pseudonym": "RN1",
+    "total_profit": 38705.00001144502,
+    "total_volume": 1558076.700448,
+    "markets_traded": 100,
+    "win_rate": 0.0,
+    "leaderboard_rank": 33,
+    "last_updated": "2026-03-23 12:29:43"
+  },
+  {
+    "address": "0xe5241830e8876c115d7dc8311ad9f43d85fdd34f",
+    "pseudonym": "Sportbetting76",
+    "total_profit": 36045.143400121364,
+    "total_volume": 45085.061758,
+    "markets_traded": 37,
+    "win_rate": 0.1892,
+    "leaderboard_rank": 34,
+    "last_updated": "2026-03-23 12:29:44"
+  },
+  {
+    "address": "0xa80e3fe5e7a445fa047fe6de1e27f9a15217b94b",
+    "pseudonym": "bin8888",
+    "total_profit": 31296.804630357994,
+    "total_volume": 410.0,
+    "markets_traded": 4,
+    "win_rate": 0.5,
+    "leaderboard_rank": 35,
+    "last_updated": "2026-03-23 12:29:44"
+  },
+  {
+    "address": "0xead02f1568144be782d762e2b6a719302830f3ba",
+    "pseudonym": "0xead02f1568144be782d762e2b6a719302830f3ba",
+    "total_profit": 29740.396162367862,
+    "total_volume": 80260.260671,
+    "markets_traded": 4,
+    "win_rate": 0.0,
+    "leaderboard_rank": 36,
+    "last_updated": "2026-03-23 12:29:45"
+  },
+  {
+    "address": "0x96489abcb9f583d6835c8ef95ffc923d05a86825",
+    "pseudonym": "anoin123",
+    "total_profit": 29117.181420280594,
+    "total_volume": 131110.310147,
+    "markets_traded": 100,
+    "win_rate": 0.0,
+    "leaderboard_rank": 37,
+    "last_updated": "2026-03-23 12:29:46"
+  },
+  {
+    "address": "0x388537259dc9e693c1c9b96fdf07a63f6b7aca77",
+    "pseudonym": "easypredict",
+    "total_profit": 29100.522027294133,
+    "total_volume": 166273.748842,
+    "markets_traded": 100,
+    "win_rate": 0.0,
+    "leaderboard_rank": 38,
+    "last_updated": "2026-03-23 12:29:46"
+  },
+  {
+    "address": "0xdd92232bcdfbbac04132b3cbacbf32c2e5b16b2a",
+    "pseudonym": "ElizabethCS",
+    "total_profit": 28973.24141534418,
+    "total_volume": 174978.294825,
+    "markets_traded": 4,
+    "win_rate": 0.5,
+    "leaderboard_rank": 39,
+    "last_updated": "2026-03-23 12:29:47"
+  },
+  {
+    "address": "0x84dbb7103982e3617704a2ed7d5b39691952aeeb",
+    "pseudonym": "ShucksIt69",
+    "total_profit": 28610.64057039516,
+    "total_volume": 79902.107365,
+    "markets_traded": 10,
+    "win_rate": 0.4,
+    "leaderboard_rank": 40,
+    "last_updated": "2026-03-23 12:29:47"
+  },
+  {
+    "address": "0x52c2143f69dd3dcd249f688623c64ab5f7900556",
+    "pseudonym": "0xcdlambjrrt0lk1en0js1mps0nipda1lyjfk",
+    "total_profit": 28448.513062569808,
+    "total_volume": 72523.352757,
+    "markets_traded": 37,
+    "win_rate": 0.0,
+    "leaderboard_rank": 41,
+    "last_updated": "2026-03-23 12:29:48"
+  },
+  {
+    "address": "0xa1f18f4bb335f0c0149176385ff73158edc4c5f8",
+    "pseudonym": "0xa1f18f4bb335f0c0149176385ff73158edc4c5f8",
+    "total_profit": 28045.500826625997,
+    "total_volume": 0.0,
+    "markets_traded": 2,
+    "win_rate": 0.5,
+    "leaderboard_rank": 42,
+    "last_updated": "2026-03-23 12:29:48"
+  },
+  {
+    "address": "0x00425c692a667981118f679ef68fdc775257321e",
+    "pseudonym": "99problems123",
+    "total_profit": 27321.391383058603,
+    "total_volume": 120495.517124,
+    "markets_traded": 100,
+    "win_rate": 0.0,
+    "leaderboard_rank": 43,
+    "last_updated": "2026-03-23 12:29:49"
+  },
+  {
+    "address": "0x7744bfd749a70020d16a1fcbac1d064761c9999e",
+    "pseudonym": "chungguskhan",
+    "total_profit": 24709.22622321933,
+    "total_volume": 105107.42999999998,
+    "markets_traded": 100,
+    "win_rate": 0.0116,
+    "leaderboard_rank": 44,
+    "last_updated": "2026-03-23 12:29:50"
+  },
+  {
+    "address": "0xd02292ba4a3b0ac9594b74868220f6ebef896461",
+    "pseudonym": "KKStone",
+    "total_profit": 24679.141595387933,
+    "total_volume": 25449.420407,
+    "markets_traded": 4,
+    "win_rate": 0.5,
+    "leaderboard_rank": 45,
+    "last_updated": "2026-03-23 12:29:50"
+  },
+  {
+    "address": "0x63ce342161250d705dc0b16df89036c8e5f9ba9a",
+    "pseudonym": "0x8dxd",
+    "total_profit": 23472.05885189021,
+    "total_volume": 1510546.4556689998,
+    "markets_traded": 24,
+    "win_rate": 0.5,
+    "leaderboard_rank": 46,
+    "last_updated": "2026-03-23 12:29:51"
+  },
+  {
+    "address": "0xfed8ff0b541ce9a66d632aedebe81bdd1b2c4388",
+    "pseudonym": "JudgeLance",
+    "total_profit": 23370.01336763698,
+    "total_volume": 510.0,
+    "markets_traded": 7,
+    "win_rate": 0.25,
+    "leaderboard_rank": 47,
+    "last_updated": "2026-03-23 12:29:51"
+  },
+  {
+    "address": "0xde17f7144fbd0eddb2679132c10ff5e74b120988",
+    "pseudonym": "0xdE17f7144fbD0eddb2679132C10ff5e74B120988-1772205225932",
+    "total_profit": 23210.1464455697,
+    "total_volume": 1357758.395793,
+    "markets_traded": 100,
+    "win_rate": 0.3333,
+    "leaderboard_rank": 48,
+    "last_updated": "2026-03-23 12:29:52"
+  },
+  {
+    "address": "0xaca23974e2b8131efbafaa1fe03ea9595ea0b9a1",
+    "pseudonym": "ellio8989",
+    "total_profit": 22975.706385006404,
+    "total_volume": 3114.23,
+    "markets_traded": 3,
+    "win_rate": 0.5,
+    "leaderboard_rank": 49,
+    "last_updated": "2026-03-23 12:29:52"
+  },
+  {
+    "address": "0x68c24bf4a8ad4d79a6fe4b8eec6f93a02dfd1711",
+    "pseudonym": "mombil",
+    "total_profit": 22246.17049686925,
+    "total_volume": 301294.065116,
+    "markets_traded": 100,
+    "win_rate": 0.6977,
+    "leaderboard_rank": 50,
+    "last_updated": "2026-03-23 12:29:53"
+  }
+]
