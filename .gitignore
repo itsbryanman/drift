@@ -1,5 +1,7 @@
 .env
 GEMINIapi.TXT
+drift.db
+data/cache/
 
 __pycache__/
 *.py[cod]
